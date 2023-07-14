@@ -11,4 +11,6 @@ Welcome to the open-sea-plane wiki!
 - If you would like to collaborate on a project that is not yours with someone outside of the repo. group, please 
   get permission from the project owner before publicly exposing the code.
 
-- (Future rules here)
+- How do I test the functionality of my C code?? Use an online compiler - https://www.programiz.com/c-programming/online-compiler/
+
+- (Future rules and/or comments here)
